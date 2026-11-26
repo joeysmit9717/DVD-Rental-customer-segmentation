@@ -1,6 +1,12 @@
 # DVD-Rental-customer-segmentation
 Customer segmentation using PostgreSQL, K-Means clustering and Principal Component Analysis (PCA).
 
+## Dataset & Attribution
+
+The dataset used in this project was obtained from its original source and is not owned or created by me. It is used for educational and portfolio purposes only.
+
+All rights and ownership of the original dataset remain with their respective owners. Please refer to the original source for licensing information and terms of use.
+
 Customer Segmentation with KMeans
 =================================
 
