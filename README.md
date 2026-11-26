@@ -7,6 +7,8 @@ The dataset used in this project was obtained from its original source and is no
 
 All rights and ownership of the original dataset remain with their respective owners. Please refer to the original source for licensing information and terms of use.
 
+https://github.com/syedjaferk/postgres_sample_database/blob/main/dvd_rental/dvdrental.tar
+
 Customer Segmentation with KMeans
 =================================
 
